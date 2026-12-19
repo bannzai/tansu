@@ -4,7 +4,7 @@
 
 - 何を作るか・何で判定するか: [documents/DIRECTION.md](documents/DIRECTION.md)
 - 要件と制約: [documents/PROJECT.md](documents/PROJECT.md)
-- 開発の進め方 (検証は GitHub Actions で行う): [AGENTS.md](AGENTS.md)
+- 開発の進め方 (検証の入口): [AGENTS.md](AGENTS.md)
 
 ## 使い方
 

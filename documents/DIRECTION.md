@@ -48,7 +48,7 @@ MVP に入れないもの: Notion との同期、他人への配布 (crates.io�
 | --- | --- | --- | --- |
 | 2026-10-02 | 関門 1 の前 (castle #1349) | QA.md を正のまま残す案ではなく、DB を正にして移行後に QA.md を廃止する。ツールの形は Web アプリ。agent からは CLI と MCP の両方。castle 側の QA.md に依存する 11 箇所をすべて置き換える。既存のエビデンスも DB に取り込む | bannzai |
 | 2026-10-08 | 関門 1 の前 | リポジトリ名 tansu・公開設定 public・構成 TypeScript (Bun + SQLite、Web / CLI / MCP) ( https://github.com/bannzai/IdeaMemo/issues/350 の立ち上げ情報) | bannzai |
-| 2026-10-08 | 関門 1 の前 | ビルド・テスト・ブラウザの動作確認は外部のマシン (public の間は GitHub Actions と webtunnel、private にしたら Devin) で行い、開発マシンでは行わない (`/create-new-app` の起動時の指示) | bannzai |
+| 2026-10-08 | 関門 1 の前 | ビルド・テスト・ブラウザの動作確認をどのマシンで行うかは、このリポジトリでは決めず、ユーザー設定 (`~/.claude/` の CLAUDE.md・rule・skill) に従う (2026-12-19 に bannzai の指示で、外部のマシンで行い開発マシンでは行わないとした `/create-new-app` の起動時の指示を置き換えた。https://github.com/bannzai/castle/issues/4575 ) | bannzai |
 | 2026-10-08 | 関門 1 の前 | 需要・競合・マネタイズの事前評価 (evaluate-service-idea) は行わない。自分が使う道具で、代替案の比較と採否は castle #1349 で済んでいるため | agent |
 | 2026-10-08 | 関門 1 の前 | 文書・コードのコメントは日本語で書く (同じ構成の bannzai/agent-timeline が関門 1 で「OSS として扱い、ドキュメントを含めて日本語でよい」と決めた先例に合わせた)。OSS として扱うか・ライセンスは関門 1 で聞く | agent |
 | 2026-10-08 | 関門 1 の前 | ログイン・クラウドのホスティング・外部への送信を持たないため、利用規約・プライバシーポリシー・紹介サイト・Search Console は作らず、README の記載で代える。GCP・Crashlytics・ストア配布・課金も対象外 (「外部への送信を持たない」はローカルを選んだ時の話に 2026-10-11 の行で縮めた。法務ドキュメントを作らない根拠は `documents/PROJECT.md`「インフラの決定」) | agent |
