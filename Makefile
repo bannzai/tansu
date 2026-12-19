@@ -1,5 +1,5 @@
 # 引数なしの make で、サーバーを起動してブラウザで開く (人が手で動作確認するための入口)。
-# 検査・テストは CI (.github/workflows/ci.yml) が行い、make には含めない。agent は開発マシンで実行しない (AGENTS.md「検証」)。
+# 検査・テストは CI (.github/workflows/ci.yml) が行い、make には含めない。
 .DEFAULT_GOAL := web
 
 # ブラウザで開く URL をサーバーの待ち受けと一致させるため、serve サブコマンドの既定のポートと同じ値にする。環境変数 TANSU_PORT で上書きできる。

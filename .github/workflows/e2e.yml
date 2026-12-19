@@ -1,6 +1,6 @@
 name: E2E
 
-# E2E は PR ごとの必須チェックにせず、画面を確かめたい時に gh workflow run e2e.yml --ref <ブランチ> で起動する
+# E2E は PR ごとの必須チェックにしない。この workflow は gh workflow run e2e.yml --ref <ブランチ> で起動する
 # (方針: bannzai/castle の setup-ci skill references/ci-design.md の 2。起票元: https://github.com/bannzai/castle/issues/2302 )
 on:
   workflow_dispatch:
